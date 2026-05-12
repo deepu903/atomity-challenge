@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ─── DARK THEME (default) ─── */
+:root {
+  --color-bg-primary: #112E20;
+  --color-bg-secondary: #163A28;
+  --color-bg-card: #1A4631;
+  --color-bg-card-hover: #20533B;
+  --color-border-subtle: rgba(255, 255, 255, 0.15);
+  --color-border-active: #749D47;
+  --color-text-primary: #F8F9F5;
+  --color-text-secondary: #B0C9B6;
+  --color-text-muted: #779680;
+  --color-accent-primary: #749D47;
+  --color-accent-secondary: #EEDCBA;
+  --color-accent-success: #618D37;
+  --color-accent-warning: #EEDCBA;
+  --color-accent-danger: #D9534F;
+  --color-accent-savings: #749D47;
+  --color-glow-primary: rgba(116, 157, 71, 0.2);
+  --color-glow-success: rgba(97, 141, 55, 0.2);
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-xxl: 4rem;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  --font-display: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* ─── LIGHT THEME ─── */
+[data-theme="light"] {
+  --color-bg-primary: #F5F7F2;
+  --color-bg-secondary: #E8ECE4;
+  --color-bg-card: #FFFFFF;
+  --color-bg-card-hover: #F0F3EC;
+  --color-border-subtle: rgba(17, 46, 32, 0.1);
+  --color-border-active: #749D47;
+  --color-text-primary: #112E20;
+  --color-text-secondary: #2E523E;
+  --color-text-muted: #5D7D6A;
+  --color-glow-primary: rgba(116, 157, 71, 0.1);
+  --color-glow-success: rgba(97, 141, 55, 0.1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-text-muted); border-radius: var(--radius-full); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.cq-container { container-type: inline-size; }
